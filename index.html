@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Wyndham — Old Money Men's Clothiers</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Pinyon+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.css" integrity="sha512-xWIcG98IArXxegzS8Vo9iYMKuPgbXOG8O1mlHrj4MmNFxsBDltGxHJGg4JK80MVEmLRpdbWtphhm+S6Wx9o73g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- eleminate below later -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="nav">
+        <div class="container nav-inner">
+        <a class="logo" href="#">WYNDHAM</a>
+        <nav class="desktop-nav">
+            <a href="#collections">Collections</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="nav-actions">
+            <button id="searchBtn" aria-label="Search">🔍</button>
+            <button id="cartBtn" aria-label="Cart"><i class="fa-solid fa-cart-shopping"></i> <span id="cartCount" class="badge">0</span></button>
+            <button id="hamburger" aria-label="Menu">☰</button>
+        </div>
+        </div>
+        <div id="mobileMenu" class="mobile-menu">
+        <a href="#collections">Collections</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+            <small class="overline">Timeless Menswear</small>
+            <h1>Wyndham — Quiet wealth, considered <span>style</span></h1>
+            <p class="lead">Refined essentials and heritage tailoring inspired by European country houses. Calm palette. Lasting materials.</p>
+            <div class="hero-cta">
+                <a class="btn btn-primary" href="#collections">Shop Collections</a>
+                <a class="btn btn-ghost" href="#about">Our Story</a>
+            </div>
+            </div>
+            <div class="hero-image">
+            <div class="image-placeholder">Image</div>
+            </div>
+        </div>
+        </section>
+
+        <!-- Collections / Products -->
+        <section id="collections" class="section">
+        <div class="container">
+            <div class="section-head">
+            <h2>Collections</h2>
+            <div class="filters">
+                <select id="filterSelect">
+                <option value="all">All</option>
+                <option value="outerwear">Outerwear</option>
+                <option value="knitwear">Knitwear</option>
+                <option value="shirts">Shirts</option>
+                <option value="accessories">Accessories</option>
+                </select>
+                <input id="searchInput" placeholder="Search products" />
+            </div>
+            </div>
+
+            <div id="productGrid" class="product-grid">
+            <!-- products injected by JS -->
+            </div>
+        </div>
+        </section>
+
+        <!-- Feature band -->
+        <section class="feature-band">
+        <div class="container band-grid">
+            <div>
+            <h3>Slow made</h3>
+            <p>Pieces crafted for longevity from natural fibers.</p>
+            </div>
+            <div>
+            <h3>Heritage Details</h3>
+            <p>Subtle tailoring and considered finishes.</p>
+            </div>
+            <div>
+            <h3>Free shipping</h3>
+            <p>Orders over €250 within the EU.</p>
+            </div>
+        </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section muted">
+        <div class="container about-grid">
+            <div class="about-text">
+            <h2>Our Story</h2>
+            <p>Founded with a simple idea: make well-considered clothes that age gracefully. Inspired by archives and country-house wardrobes, we focus on silhouette, fabric and proportion — nothing loud, everything lasting.</p>
+            <a class="btn" href="#contact">Get in touch</a>
+            </div>
+            <div class="about-image image-placeholder">Image</div>
+        </div>
+        </section>
+
+        <!-- Cart Modal -->
+        <div id="cartModal" class="cart-modal" aria-hidden="true">
+        <div class="cart-panel">
+            <header>
+            <h3>Your Cart</h3>
+            <button id="closeCart">✕</button>
+            </header>
+            <div id="cartItems" class="cart-items"></div>
+            <div class="cart-footer">
+            <div class="cart-total">Total: €<span id="cartTotal">0.00</span></div>
+            <button id="checkoutBtn" class="btn btn-primary">Checkout</button>
+            </div>
+        </div>
+        </div>
+
+        <!-- Contact -->
+        <footer id="contact" class="site-footer">
+        <div class="container footer-grid">
+            <div>
+            <h4>Wyndham</h4>
+            <p>Quietly made menswear — built to last.</p>
+            </div>
+            <div>
+            <h5>Contact</h5>
+            <p>hello@wyndham.example</p>
+            </div>
+        </div>
+        <div class="copyright">© <span id="year"></span> Wyndham</div>
+        </footer>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>
